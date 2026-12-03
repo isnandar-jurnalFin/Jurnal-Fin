@@ -1,0 +1,36 @@
+{
+  "name": "FinJournal — Jurnal Keuangan Pribadi",
+  "short_name": "FinJournal",
+  "description": "Aplikasi jurnal keuangan pribadi terhubung Google Spreadsheet dengan saldo cash aktif, batas minimal cash Rp500.000, target tabungan, dan manajemen hutang fleksibel.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B2F3A",
+  "theme_color": "#0B2F3A",
+  "lang": "id",
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512x512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
