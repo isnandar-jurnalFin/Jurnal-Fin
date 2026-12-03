@@ -1,0 +1,11 @@
+{
+  "background_color": "#5bcbcd",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "JurFin",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "jurnal-fin.vercel",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
